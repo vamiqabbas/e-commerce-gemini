@@ -1,0 +1,121 @@
+:root {
+  /* Color Palette - Modern & Premium */
+  --foreground-rgb: 23, 23, 23;
+  --background-start-rgb: 255, 255, 255;
+  --background-end-rgb: 250, 250, 255;
+  
+  --primary: #0F172A; /* Slate 900 */
+  --primary-foreground: #F8FAFC;
+  
+  --accent: #6366F1; /* Indigo 500 */
+  --accent-hover: #4F46E5;
+  
+  --muted: #F1F5F9;
+  --muted-foreground: #64748B;
+  
+  --card: #FFFFFF;
+  --card-foreground: #0F172A;
+  
+  --border: #E2E8F0;
+  
+  /* Spacing */
+  --radius: 0.75rem;
+  
+  /* Animations */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 15, 23, 42;
+    --background-end-rgb: 10, 10, 15;
+    
+    --primary: #F8FAFC;
+    --primary-foreground: #0F172A;
+    
+    --accent: #818CF8;
+    --accent-hover: #6366F1;
+    
+    --muted: #1E293B;
+    --muted-foreground: #94A3B8;
+    
+    --card: #1E293B;
+    --card-foreground: #F8FAFC;
+    
+    --border: #334155;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      rgb(var(--background-start-rgb)),
+      rgb(var(--background-end-rgb))
+    )
+    no-repeat min-h-screen;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+/* Utilities */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--radius);
+    font-weight: 600;
+    transition: all var(--transition-fast);
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    transition: var(--transition-normal);
+}
+
+.card:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}

@@ -1,0 +1,112 @@
+.emptyContainer {
+    text-align: center;
+    padding: 6rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.title {
+    margin: 3rem 0;
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+}
+
+@media (min-width: 900px) {
+    .grid {
+        grid-template-columns: 2fr 1fr;
+    }
+}
+
+.cartItems {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.item {
+    display: flex;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    align-items: center;
+}
+
+.itemImage {
+    width: 80px;
+    height: 80px;
+    background: var(--muted);
+    border-radius: 0.5rem;
+}
+
+.itemDetails {
+    flex: 1;
+}
+
+.itemPrice {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.itemQuantity {
+    color: var(--muted-foreground);
+    font-size: 0.9rem;
+    margin-top: 0.25rem;
+}
+
+.removeBtn {
+    color: #ef4444;
+    font-size: 0.9rem;
+    padding: 0.5rem;
+}
+
+.removeBtn:hover {
+    text-decoration: underline;
+}
+
+.clearBtn {
+    align-self: flex-start;
+    color: var(--muted-foreground);
+    text-decoration: underline;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+}
+
+.summary {
+    background: var(--card);
+    padding: 2rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    height: fit-content;
+}
+
+.summary h2 {
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.summaryRow {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.total {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-top: 1rem;
+}
+
+.checkoutBtn {
+    width: 100%;
+    margin-top: 2rem;
+}
